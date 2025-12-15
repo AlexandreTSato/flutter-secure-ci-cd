@@ -161,7 +161,7 @@ jobs:
       # ---------------------------------------------------------------------------
       - name: 📤 Upload MobSF reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: mobsfscan-report
           path: |
@@ -229,7 +229,7 @@ jobs:
 
       - name: 📤 Upload Trivy report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: trivy-report
           path: trivy-report.json
