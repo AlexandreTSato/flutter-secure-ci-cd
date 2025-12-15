@@ -105,7 +105,7 @@ jobs:
 
       # --- RESULTADOS: Upload para Download (Artefatos) ---
       - name: 📦 Upload de Artefatos ZAP para Download
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: ZAP-DAST-Reports-${{ github.sha }}
           path: |
