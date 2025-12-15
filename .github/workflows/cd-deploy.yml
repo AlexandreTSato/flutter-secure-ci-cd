@@ -37,7 +37,7 @@ jobs:
       # ----------------------------
       - name: ⬇️ Cache de Instalação do Cosign
         id: cache-cosign
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: /usr/local/bin/cosign # Ou o caminho onde o Cosign é instalado/usado (geralmente /usr/local/bin)
           key: ${{ runner.os }}-cosign-v1.0 # Use uma chave que invalida quando a versão do Cosign muda

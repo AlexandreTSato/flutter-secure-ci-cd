@@ -79,14 +79,14 @@ jobs:
     # 2️⃣ CACHES PARA ACELERAR O BUILD
     # ============================================================
     - name: ♻️ Cache Pub (Flutter/Dart)
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
         path: ~/.pub-cache
         key: ${{ runner.os }}-pub-${{ hashFiles('**/pubspec.lock') }}
         restore-keys: ${{ runner.os }}-pub-
 
     - name: ♻️ Cache .dart_tool + build
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
         path: |
           **/.dart_tool
@@ -95,7 +95,7 @@ jobs:
         restore-keys: ${{ runner.os }}-darttools-
 
     - name: ♻️ Cache Gradle (Android)
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
         path: |
           ~/.gradle/caches
@@ -104,7 +104,7 @@ jobs:
         restore-keys: ${{ runner.os }}-gradle-
 
     - name: ♻️ Cache pip (MobSF)
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
         path: ~/.cache/pip
         key: ${{ runner.os }}-pip-${{ hashFiles('**/pubspec.lock') }}
