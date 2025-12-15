@@ -43,7 +43,7 @@ jobs:
       # 2) CACHES (Python, Trivy)
       # ---------------------------------------------------------------------------
       - name: ⚡ Cache pip dependencies
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.cache/pip
           key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements*.txt', 'pyproject.toml', 'security/**', 'scripts/**') }}
@@ -51,7 +51,7 @@ jobs:
             ${{ runner.os }}-pip-
 
       - name: ⚡ Cache Trivy vulnerability DB
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.cache/trivy
           key: trivy-${{ runner.os }}-${{ github.run_id }}
@@ -96,7 +96,7 @@ jobs:
           fi
 
       - name: ⚡ Cache MobSFScan
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.cache/pip
           key: mobsfscan-${{ runner.os }}-${{ hashFiles('security/mobsfscan-config.yaml') }}
